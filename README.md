@@ -46,12 +46,10 @@
 
 ---
 
-## 🌌 Mission Control
+## Project Sumamry
+RecycleVision is an AI-powered Streamlit application that identifies waste from an image, webcam capture, or batch upload, then guides the user toward eco-friendly disposal. A floating Eco-Assistant chatbot adds recycling tips and sustainability guidance in a mobile-ready, neon-inspired interface.
 
-**RecycleVision** is an AI-powered Streamlit application that identifies waste from an image, webcam capture, or batch upload, then guides the user toward eco-friendly disposal. A floating Eco-Assistant chatbot adds recycling tips and sustainability guidance in a mobile-ready, neon-inspired interface.
-
-> **Scan. Classify. Recycle smarter.** ♻️
-
+> *Scan. Classify. Recycle smarter.♻️*
 ## ⚡ System Capabilities
 
 | Module | What it does |
