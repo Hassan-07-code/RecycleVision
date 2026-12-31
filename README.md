@@ -2,13 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,35:052e16,70:065f46,100:22c55e&text=RecycleVision&fontSize=72&fontColor=ecfdf5&fontAlignY=38&desc=Smart%20Waste%20Classifier%20and%20Eco%20Chatbot&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="RecycleVision neon banner"/>
 
-<a href="https://recycle-vision-by-hassan.streamlit.app/">
+<a href="https://recycle-vision-10.streamlit.app/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=900&lines=AI-Powered+Waste+Classification;MobileNetV2+%7C+10+Waste+Classes;Robotics+Semester+Project;Scan.+Classify.+Recycle+Smarter." alt="Animated RecycleVision tagline"/>
 </a>
 
 <br/>
 
-<a href="https://recycle-vision-by-hassan.streamlit.app/"><img src="https://img.shields.io/badge/LIVE%20APP-Launch%20RecycleVision-22c55e?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live app"/></a>
+<a href="https://recycle-vision-10.streamlit.app/"><img src="https://img.shields.io/badge/LIVE%20APP-Launch%20RecycleVision-22c55e?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live app"/></a>
 <a href="https://github.com/Hassan-07-code/RecycleVision"><img src="https://img.shields.io/badge/GitHub-RecycleVision-020617?style=for-the-badge&logo=github&logoColor=22c55e" alt="GitHub repository"/></a>
 <img src="https://img.shields.io/badge/Model-MobileNetV2-065f46?style=for-the-badge&logo=tensorflow&logoColor=white" alt="MobileNetV2"/>
 <img src="https://img.shields.io/badge/Validation%20Accuracy-93.59%25-16a34a?style=for-the-badge&logo=target&logoColor=white" alt="93.59 percent validation accuracy"/>
@@ -165,7 +165,7 @@ RecycleVision/
 
 <div align="center">
 
-<a href="https://recycle-vision-by-hassan.streamlit.app/"><img src="https://img.shields.io/badge/▶%20OPEN%20LIVE%20APP-RecycleVision-22c55e?style=for-the-badge" alt="Open live app"/></a>
+<a href="https://recycle-vision-10.streamlit.app/"><img src="https://img.shields.io/badge/▶%20OPEN%20LIVE%20APP-RecycleVision-22c55e?style=for-the-badge" alt="Open live app"/></a>
 
 <br/><br/>
 
